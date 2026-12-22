@@ -85,7 +85,7 @@ eating-michikusa/
 
 最も簡単な方法は Vercel にデプロイすることです。環境変数で API キーを安全に管理できます。
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/ganondorofu/eating-michikusa)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/komeniki/eating-michikusa)
 
 1. 上のボタンをクリックして Vercel にデプロイ
 2. デプロイ後、Vercel ダッシュボードで **Settings** → **Environment Variables** に移動
@@ -103,7 +103,7 @@ eating-michikusa/
 #### 1. リポジトリをクローン
 
 ```bash
-git clone https://github.com/ganondorofu/eating-michikusa.git
+git clone https://github.com/komeniki/eating-michikusa.git
 cd eating-michikusa
 ```
 
